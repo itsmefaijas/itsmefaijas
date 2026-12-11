@@ -17,8 +17,9 @@
 A specialized, zero-dependency assessment tool engineered for Omani SMEs. It evaluates VAT registration status and annual turnover thresholds to generate an actionable, phased preparation roadmap for the 2027 national e-invoicing rollout.
 - 🔗 **Launch Application:** `https://itsmefaijas.github.io/oman-fawtara-readiness-checker/`
 
-#### 💼 Gulf VAT & Corporate Tax Calculator
-A comprehensive, multi-jurisdiction financial calculation engine designed to navigate the complexities of tax compliance across Oman and the UAE. Features real-time tax rate logic and dynamic currency conversion.
+#### 💼 Oman VAT & Corporate Tax Calculator
+A free, mobile-friendly estimator that runs entirely in the browser. Calculates VAT (inclusive or exclusive) with Oman as the default and presets for the UAE, Bahrain and Saudi Arabia, checks the Oman VAT registration threshold (OMR 38,500), and estimates Oman corporate income tax at 15% or the 3% small-enterprise rate. Results can be copied, printed or shared on WhatsApp.
+- 🔗 **Launch Application:** [itsmefaijas.github.io/oman-tax-calculator](https://itsmefaijas.github.io/oman-tax-calculator/)
 
 #### 🛠️ SME Business Automation Suite
 Tailored enterprise resource planning (ERP) integrations and digital workflow automation designed to eliminate manual overhead and scale operational efficiency for growing businesses.
