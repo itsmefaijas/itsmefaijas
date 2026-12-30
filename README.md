@@ -1,6 +1,6 @@
 # Hi, I'm Faijas Thacharakkal 👋
 
-Co-founder of [AutoTechServe](https://autotechserve.com) · Sohar, Oman · Building practical digital products for Oman & the UAE.
+Building web apps & automation for small businesses · Sohar, Oman · Practical digital products for Oman & the UAE.
 
 I build websites, business tools and phone-first apps in English, Arabic and Malayalam — simple for the person using them every day.
 
